@@ -9,9 +9,9 @@
 @keyframes pulse{50%{opacity:.35}}
 .rise{}
 .blink{animation:blink 1s steps(1) infinite}
-.dot{fill:#78aaff;animation:drift 9s ease-in-out infinite}
-.brun{animation:brun 4s linear infinite}@keyframes brun{to{stroke-dashoffset:-536}}</style><rect x="8" y="8" width="220" height="48" rx="4" fill="#04080f"/>
-<rect x="8" y="8" width="220" height="48" rx="4" fill="#4d8dff" fill-opacity=".06" stroke="#4d8dff" stroke-opacity=".75"/>
+.dot{fill:#9fffd0;animation:drift 9s ease-in-out infinite}
+.brun{animation:brun 4s linear infinite}@keyframes brun{to{stroke-dashoffset:-536}}</style><rect x="8" y="8" width="220" height="48" rx="4" fill="#090a0a"/>
+<rect x="8" y="8" width="220" height="48" rx="4" fill="#2fd18a" fill-opacity=".06" stroke="#2fd18a" stroke-opacity=".75"/>
 <rect class="brun" x="8" y="8" width="220" height="48" rx="4" fill="none" stroke="#9cc2ff" stroke-width="2" stroke-dasharray="60 476"/>
 <defs><filter id="bf" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="1.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
 <text x="118.0" y="38.0" text-anchor="middle" class="d" font-size="17" font-weight="600" letter-spacing="1" fill="#9cc2ff">VISIT PORTFOLIO  ↗</text></svg>
