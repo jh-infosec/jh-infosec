@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236" height="64" viewBox="0 0 236 64" role="img" aria-label="Visit Portfolio"><title>Visit Portfolio</title><style>@font-face{font-family:'CP';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAT0AA4AAAAACpQAAAShAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbhDIcMAZgAIEMEQgKhjiETwE2AiQDSAsmAAQgBYNyByAbjggjEbZ7cXqF4C8SeEPqn6wRlvMIhJGpsXiIV4eBRd3D84plkwkx8U/neHhae37nzs6TLyqaVMEboWj8mSRWRaNH2IF5xoXel2FlH8yQA2DILpvd98wb2x2oAJ5ltMhc1D3YSVW65Ismqh9ESxfA//X3mr6fdIzVbpkARWMJcIQ2pTRqQD8WDbWCFTxgrdwd1z5+ICfevRPo+Zs/QqPnV6CIDdvWCunj7p9FoDEgCUkLIdDQQOMVs+cuXq314c7TR7U+Le44oLUM5V8gDu05eVQdgZAldYXGhsZYoamMpK3OQlLVUGhYHoXG5UjyWsbnflfXiPL4GDx6Owx9A1AevS0MvbliTedcHG9pvclj80SasRlKEakj2QBMO7dRjLkQ2hfZW3sNBzuU2RrJqJI1FMdPGqiAUJUUsppQ0UQAuWt9aSrgruexy3txz/uqGlAyg8o257WFNB9Nqc2oYNnZLYUqvROuDQCQ0WW/oaqRxppqprkWQiM1uQzAWoNYaGYhgRne2o9jONhQYldqV7saK6dRab0K6Y7nYtEesdXIGAg1kF5wrbNmL+r+Wneni+//L+Xv01gExF8porsCCRK3Voh7lJ1HR80VGupurgUWW261tfY64LBjTpfJ6C+zEp18DssfRoNep91KJ+PRsMAfJUT51wy0BL3RBt8R7QC5Dwwx+SOkRLphrtZVutqk2tkxm9dzLmjYuXnR7UvAYgAxDdvRXIjW18+pX1JL1yzG1XOqYAVd2S4IbAdQiFHRxkAGkKqDNJzXDHUtQV49hUAEBcE6akQAQMo1DItcz2uH1DIA7wi0InuiFtgMKUTVIwDDEIA0bKdijSLCsAY9xfaISH1sWKoZga5UDQ2XqRiQKYwNMQQBQ88A7JozPojATqcjazMzz3D3vSAOMgQUzZBZhzIzGzvwHRBSHilKk+JwW/DeXXtfAVKHmuD4d7zg+U/yHUPjQ/TPxpevyLlc2Zs1ZBYPfL+goCpGDx0dooGXb9A8tY+GtvOQ52Z43s3zjZqXu8ERDvL8BVEMg7cNt/B6fKuRgKUzw5MOWh9y+PsMAX0HmzqahPb2s22jywvOdJw6pIJQS3BvZO82ZkNS/aSCzEX1kih7sbELr8YI4561Db0ZGqfjg/hHqbaq5kCnijmTCnQtEZmZnZj1Xrnf0Kg0Nf1uPlE7M+u8cq+xaeARLgJ9XbamjpYxeexkx0nEa2DbPwCB4MbQ5uFtzSb/WweK3+G7qx3f4LdKtNGMdD59hpoEgj8omD5MoYZdBHWYlmmJjVEjjTc3GlqUBpibPpycrnrnW/YTdMa4NF3rdLNZ3GodNZP9NzctMC4ez0jN9Y8XrQVa6izhvWo2KkRugE+JZGGgT2VJUz/KClP9UZqzsoqZMfQyq/rHJiUlKyOaJIiEcdodfqZG5BgRiZ09szuZCo5gkfGa3M3FGPkbE3kiytoAoxcJUQaCNpsgETHfZcVyn63PrWEHZ1urbfFap9RqeNl1VHN9UlLuZas4Id/bqTmsdvPUUCpdzIQ2OzpbZqI6c73RktzPHG6mborv/IigLGKpn6QGO4bjNSxMzVHG2k4=) format('woff2')}
+
+.m{font-family:'JBM',ui-monospace,Consolas,Menlo,monospace} .d{font-family:'CP','Segoe UI',system-ui,sans-serif} .b{font-family:'PX','Segoe UI',system-ui,sans-serif}
+@keyframes blink{50%{opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes rspin{to{transform:rotate(-360deg)}}
+@keyframes drift{0%,100%{transform:translate(0,0);opacity:.25}50%{transform:translate(16px,-12px);opacity:.9}}
+@keyframes rise{}
+@keyframes pulse{50%{opacity:.35}}
+.rise{}
+.blink{animation:blink 1s steps(1) infinite}
+.dot{fill:#9fffd0;animation:drift 9s ease-in-out infinite}
+.brun{animation:brun 4s linear infinite}@keyframes brun{to{stroke-dashoffset:-536}}</style><rect x="8" y="8" width="220" height="48" rx="4" fill="#090a0a"/>
+<rect x="8" y="8" width="220" height="48" rx="4" fill="#2fd18a" fill-opacity=".06" stroke="#2fd18a" stroke-opacity=".75"/>
+<rect class="brun" x="8" y="8" width="220" height="48" rx="4" fill="none" stroke="#9cc2ff" stroke-width="2" stroke-dasharray="60 476"/>
+<defs><filter id="bf" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="1.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<text x="118.0" y="38.0" text-anchor="middle" class="d" font-size="17" font-weight="600" letter-spacing="1" fill="#9cc2ff">VISIT PORTFOLIO  ↗</text></svg>
